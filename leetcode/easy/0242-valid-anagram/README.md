@@ -36,33 +36,34 @@ C++
 ## Solution
 
 **Language:** C++  
-**Runtime:** 2 ms (beats 55.36%)  
+**Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 9.8 MB (beats 33.56%)  
-**Submitted:** 2026-12-26T08:50:33.354Z  
+**Submitted:** 2026-12-26T08:53:16.634Z  
 
 ```cpp
 class Solution {
 public:
     bool isAnagram(string s, string t) {
 
-        if(s.size() !=t.size()) return false;
-        unordered_map<char, int>mpp;
+        if (s.size() != t.size())
+            return false;
 
-        for(auto it:s){
-            mpp[it]++;
+        vector<int> freq(26, 0);
 
+        for (auto it : s) {
+            freq[it - 'a']++;
         }
 
-        for( auto it:t){
-            mpp[it]--;
+        for (auto it : t) {
+            freq[it - 'a']--;
         }
 
-         for (auto pair : mpp) {
-            if (pair.second != 0) {
+        for (int i = 0; i < 26; i++) {
+            if (freq[i] != 0)
                 return false;
-            }
         }
-         return true;
+
+        return true;
     }
 };
 ```
