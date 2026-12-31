@@ -44,12 +44,14 @@ C++
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.4 MB  
-**Submitted:** 2026-12-31T10:35:51.382Z  
+**Runtime:** 2 ms (beats 83.29%)  
+**Memory:** 18.8 MB (beats 28.64%)  
+**Submitted:** 2026-12-31T10:35:56.845Z  
 
 ```cpp
-vector<int> topKFrequent(vector<int>& nums, int k) {
+class Solution {
+public:
+   vector<int> topKFrequent(vector<int>& nums, int k) {
     unordered_map<int, int> mpp;
     for (int x : nums) mpp[x]++;
 
@@ -69,6 +71,7 @@ vector<int> topKFrequent(vector<int>& nums, int k) {
     return ans;
 }
 
+};
 ```
 
 ---
