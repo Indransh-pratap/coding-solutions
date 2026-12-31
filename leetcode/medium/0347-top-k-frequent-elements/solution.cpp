@@ -1,4 +1,6 @@
-vector<int> topKFrequent(vector<int>& nums, int k) {
+class Solution {
+public:
+   vector<int> topKFrequent(vector<int>& nums, int k) {
     unordered_map<int, int> mpp;
     for (int x : nums) mpp[x]++;
 
@@ -17,3 +19,5 @@ vector<int> topKFrequent(vector<int>& nums, int k) {
     }
     return ans;
 }
+
+};
